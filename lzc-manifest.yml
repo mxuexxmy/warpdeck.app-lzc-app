@@ -1,0 +1,22 @@
+lzc-sdk-version: "0.1"
+name: WarpDeck
+package: xyz.mxue.app.warpdeckapp
+version: 0.0.1
+description: 单页仪表板门户，快速链接访问
+homepage: https://github.com/LoganRickert/warpdeck.app
+author: LoganRickert
+application:
+  subdomain: warpdeckapp
+  background_task: false
+  multi_instance: true
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://warpdeck.xyz.mxue.app.warpdeckapp.lzcapp:8089/
+services:
+  warpdeck:
+    image: registry.lazycat.cloud/mxuexxmy/loganrickert/warpdeck:7646790c96140728
+    user: root
+    binds:
+      - /lzcapp/var/data:/app/server/data

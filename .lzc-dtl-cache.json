@@ -1,0 +1,30 @@
+{
+  "name": "WarpDeck",
+  "package": "xyz.mxue.app.warpdeckapp",
+  "description": "单页仪表板门户，快速链接访问",
+  "homepage": "https://github.com/LoganRickert/warpdeck.app",
+  "author": "LoganRickert",
+  "app_features": [],
+  "subdomain": "warpdeckapp",
+  "version": "0.0.1",
+  "iconPath": "icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "warpdeck_8089_8089": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_loganrickert_warpdeck_latest": {
+    "originalImage": "loganrickert/warpdeck:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/loganrickert/warpdeck:7646790c96140728",
+    "timestamp": "2025-08-30T13:14:06.120Z"
+  },
+  "warpdeck_volume_/app/server/data_action": "emptyDir",
+  "warpdeck_volume_/app/server/data_location": "app_data"
+}
